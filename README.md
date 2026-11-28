@@ -17,7 +17,7 @@ What is Animula? A Scheme VM for microcontrollers. Read all about it at
 | What                                        | Bytes     |
 |---------------------------------------------|-----------|
 | aniu VM, boot sector included               | **5,279** |
-| aniu + VGA graphics + keyboard + 60 Hz timer | **5,538** |
+| aniu + VGA graphics + keyboard + 60 Hz timer | **259** |
 | Breakout (laco bytecode)                    | **2,079** |
 | **Bootable image, total**                   | **7,617** |
 
